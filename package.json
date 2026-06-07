@@ -1,0 +1,24 @@
+{
+  "name": "05tech-same-site-db",
+  "version": "1.4.0",
+  "description": "React-сайт 05TECH с базой данных SQLite, авторизацией, бонусами, карточками товаров и сравнением",
+  "type": "module",
+  "scripts": {
+    "start": "node scripts/start-dev.mjs",
+    "client": "vite --host 0.0.0.0",
+    "server": "node server/server.mjs",
+    "init-db": "node server/init-db.mjs",
+    "build": "vite build"
+  },
+  "engines": {
+    "node": ">=22.5"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "latest",
+    "vite": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "lucide-react": "latest"
+  },
+  "devDependencies": {}
+}

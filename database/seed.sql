@@ -1,0 +1,1 @@
+-- Демонстрационные данные загружаются из файлов data/seed-products.json и data/seed-slides.json при первом запуске server/init-db.mjs.
